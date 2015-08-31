@@ -18,4 +18,7 @@ Take your website and host it on the internet - you can use `github pages` to ho
 Make it look nice. Use a CSS framework of your choice, such as Bootstrap, Foundation, or 960 grid.
 
 ### Insane
+Purchase a domain name for yourself and point it to your new website!
+
+### Joseph
 Plan the next lesson - ideally on Javascript, UX, and website maintenance issues.
