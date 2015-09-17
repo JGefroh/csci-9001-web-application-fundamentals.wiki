@@ -4,7 +4,7 @@ They are used to perform an action after an asynchronous method returns a result
 The premise is, instead of working with the returned data directly (which means you have to keep track of when it returns, when it fails, etc.), you work with a promise object that automatically does things when the data returns.
 
 # Definitions  
-* `promise` - an object with several methods that is returned by anything that has to run asynchronously (that isn't able to give the requested return value immediately).
+* `promise` - an object with several methods that is returned by anything that has to run asynchronously (that isn't able to give the requested return value immediately). The callback functions passed to the promise via `then`, `catch`, or `finally` are executed automatically when the promise resolves.
 * `callback` - a method that is executed after something has happened. In this context, it is a method that is executed after a promise resolves. It can have parameters.
 * `resolves` - it means that whatever has made the promise has finished its work and has a return value (or error) to provide
 * `then(callback)` - a method available on a promise. Used to declare a callback function that is executed when the promise resolves with a success.
