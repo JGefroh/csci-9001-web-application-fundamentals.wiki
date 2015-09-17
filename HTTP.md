@@ -19,3 +19,11 @@ When the server responds, it can send the following data, which the client can u
 * `Response Header` - can contain key-value pairs of information
 * `Response Body` - can be any text data - an HTML file, JSON data, empty.
 * `Status Code` - the code indicating the result of the request
+
+# $http
+$http is Angular's library for performing HTTP requests.
+* `$http.get()`  
+* `$http.put()`  
+* `$http.post()`  
+* `$http.delete()`  
+Each of these takes different parameters. All of them take a URL as their first parameter. All of them return a promise. See the API docs for more information.
