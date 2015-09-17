@@ -1,3 +1,6 @@
+[AngularJS Promises Explained as a Cartoon](http://andyshora.com/promises-angularjs-explained-as-cartoon.html)  
+[Using and Chaining Promises in AngularJS](https://www.airpair.com/angularjs/posts/angularjs-promises)
+
 Promises are basically an object that has a callback method that is executed when that promise is resolved.
 
 They are used to perform an action after an asynchronous method returns a result.
